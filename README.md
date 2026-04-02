@@ -33,7 +33,7 @@ To get a local copy up and running, follow these simple steps.
 
 - A modern web browser.
 - An API key from [OpenWeatherMap Api](https://home.openweathermap.org/api_keys)
-- Live : https://33ayushi.github.io/Weather-Application-/
+- Live : https://itsvaibhav777.github.io/Weather-Application/
 
 ### Installation
 
